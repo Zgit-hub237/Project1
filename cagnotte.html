@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cagnotte</title>
+        <link rel='stylesheet' type='text/css' href='styles.css'>
+    </head>
+    <body>
+        <h1>Cagnotte</h1>
+        <p class="cagnotte">Montant collecté : <span id="montant">0</span> €</p>
+        <input type="number" id="don" min="1" placeholder="Montant du don">
+        <button onclick="document.getElementById('montant').textContent = Number(document.getElementById('montant').textContent) + Number(document.getElementById('don').value || 0)">Participer</button>
+        <p><a href="index.html">Retour à l'accueil</a></p>
+    </body>
+</html>
